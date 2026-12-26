@@ -2,6 +2,6 @@
     using Test
     using JET
     @testset "JET" begin
-        JET.test_package(DocumenterTranslationOpenAIBackend; target_defined_modules = true)
+        JET.test_package(DocumenterTranslationOpenAIBackend)
     end
 end
